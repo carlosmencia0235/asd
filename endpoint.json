@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "status": "offline",
-  "web": null,
-  "api": null,
-  "updated": "2026-11-29T20:41:29+00:00"
+  "status": "online",
+  "web": "https://dialogue-charming-restored-marvel.trycloudflare.com",
+  "api": "https://dialogue-charming-restored-marvel.trycloudflare.com/api/v1",
+  "updated": "2026-11-29T20:47:25+00:00"
 }
