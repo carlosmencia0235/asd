@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "status": "online",
-  "web": "https://formerly-dover-wash-dame.trycloudflare.com",
-  "api": "https://formerly-dover-wash-dame.trycloudflare.com/api/v1",
-  "updated": "2026-11-29T18:13:03+00:00"
+  "status": "offline",
+  "web": null,
+  "api": null,
+  "updated": "2026-11-29T20:41:29+00:00"
 }
