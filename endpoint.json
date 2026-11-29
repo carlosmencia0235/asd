@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "status": "online",
-  "web": "https://constitution-plants-dogs-integral.trycloudflare.com",
-  "api": "https://constitution-plants-dogs-integral.trycloudflare.com/api/v1",
-  "updated": "2026-11-29T17:36:14+00:00"
+  "status": "offline",
+  "web": null,
+  "api": null,
+  "updated": "2026-11-29T18:12:34+00:00"
 }
