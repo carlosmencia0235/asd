@@ -55,7 +55,7 @@ La web y la API de HuntersTierlist estuvieron antes detrás de direcciones tempo
 
 ### Contacto
 
-¿Dudas, o algo te parece raro? Escríbenos y lo explicamos: **[tu Discord / contacto aquí]**.
+¿Dudas, o algo te parece raro? Escríbenos y lo explicamos: **[4046458 / En el servidor de Discord]**.
 
 ---
 
@@ -110,4 +110,4 @@ The HuntersTierlist website and API used to sit behind temporary addresses that 
 
 ### Contact
 
-Questions, or something looks off? Reach out and we'll explain: **[your Discord / contact here]**.
+Questions, or something looks off? Reach out and we'll explain: **[4046458 / On Discord Server]**.
