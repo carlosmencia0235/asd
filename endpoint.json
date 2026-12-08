@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "status": "online",
-  "web": "https://hunterstiers.com",
-  "api": "https://hunterstiers.com/api/v1",
-  "updated": "2026-12-08T05:14:20+00:00"
+  "status": "offline",
+  "web": null,
+  "api": null,
+  "updated": "2026-12-08T13:24:58+00:00"
 }
